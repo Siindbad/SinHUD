@@ -1,0 +1,12 @@
+SinHUD - Enhanced Hud
+0.7.2 | Initial public beta package
+
+- Location, finances, facility level and context-sensitive temperatures.
+- CU and VRAM usage bars with free capacity.
+- AI Lab training progress with remaining in-game days and hours.
+- Rack and self-service inspection cards and contextual controls.
+- Building Overview hall status and power usage.
+- Office overview hides the upper-left panels and minimap.
+- Rack shop leaves native backgrounds and price strips in place.
+- Adjustable scale, opacity, panel visibility, minimap tint and fades.
+- Optional single-player Sleep Anywhere, disabled by default.
