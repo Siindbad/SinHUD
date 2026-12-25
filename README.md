@@ -12,7 +12,7 @@ Aim at a rack to check the GPU count, compute and cooling. Here R432 is processi
 
 ## Install
 
-Tested in single-player on Windows x64 with AI Startup Simulator Beta v2.2.8 and MelonLoader v0.7.5. Other game versions and multiplayer are unverified.
+SinHUD v0.7.2 works with AI Startup Simulator Beta v2.2.9. If you already have v0.7.2, keep your current DLL. We verified the HUD, resource bars, training strip, rack inspection and building overview in single-player on Windows x64 with MelonLoader v0.7.5. Sleep Anywhere was tested on Beta v2.2.8 and is awaiting a retest on v2.2.9. Multiplayer is unverified.
 
 Download **SinHUD-v0.7.2.zip** from **Releases** on this repository. You will also need [MelonLoader v0.7.5](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5).
 
