@@ -1,5 +1,7 @@
-# SinHUD screenshots
+# SinHUD gallery
 
-[Inspect a rack](01-rack.png) · [Self-Service](04-self-service.png) · [F3 settings](02-settings.png) · [Sleep reminder](03-sleep.png)
+[Layout editor](editor.png) · [Daily operations](field-guide.png) · [Equipment inspection](inspection.png) · [Settings](settings.png) · [Sleep Anywhere](sleep.png)
 
-[Back to installation and controls](../README.md)
+The editor displays sample data. The settings image shows v0.10.0. Inspection details are from earlier builds.
+
+[Installation and controls](../README.md)
