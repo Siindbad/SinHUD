@@ -1,8 +1,8 @@
 # SinHUD - Enhanced Hud
 
-[**Download SinHUD-v0.7.2.zip**](https://github.com/Siindbad/SinHUD/releases/download/v0.7.2/SinHUD-v0.7.2.zip) · [Release notes](https://github.com/Siindbad/SinHUD/releases/tag/v0.7.2)
+[**Download SinHUD-v0.8.1.zip**](https://github.com/Siindbad/SinHUD/releases/download/v0.8.1/SinHUD-v0.8.1.zip) · [Release notes](https://github.com/Siindbad/SinHUD/releases/tag/v0.8.1)
 
-**v0.7.2 · SIINDBAD · AI Startup Simulator**
+**v0.8.1 · SIINDBAD · AI Startup Simulator**
 
 Check available compute, see how long training has left and inspect racks without leaving the floor. SinHUD is an unofficial HUD mod for AI Startup Simulator.
 
@@ -12,13 +12,15 @@ Aim at a rack to check the GPU count, compute and cooling. Here R432 is processi
 
 ## Install
 
-SinHUD v0.7.2 works with AI Startup Simulator Beta v2.2.9. If you already have v0.7.2, keep your current DLL. We verified the HUD, resource bars, training strip, rack inspection, building overview and Sleep Anywhere in single-player on Windows x64 with MelonLoader v0.7.5. Multiplayer is unverified.
+SinHUD v0.8.1 supports 30 languages and regional variants. Tested in single-player on AI Startup Simulator Beta v2.2.9 with Windows x64 and MelonLoader v0.7.5. Multiplayer is unverified.
 
-Download **SinHUD-v0.7.2.zip** from **Releases** on this repository. You will also need [MelonLoader v0.7.5](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5).
+Already using SinHUD? Close the game and replace your old SinHUD.dll with the one from the new ZIP. Keep only one copy.
+
+Download **SinHUD-v0.8.1.zip** from **Releases** on this repository. You will also need [MelonLoader v0.7.5](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5).
 
 1. Back up your save. Install MelonLoader v0.7.5 for AI Startup Simulator.
 2. Launch the game once. Wait for setup to finish and close the game at the main menu.
-3. Extract SinHUD-v0.7.2.zip into a folder in Downloads.
+3. Extract SinHUD-v0.8.1.zip into a folder in Downloads.
 4. In your Steam Library, right-click AI Startup Simulator and choose Manage → Browse local files. Open the Mods folder beside the game executable.
 5. Copy only SinHUD.dll directly into Mods. Avoid the separate AppData mods folder.
 6. Launch the game, load a save and press F3. The SinHUD settings menu confirms the mod loaded.
@@ -27,9 +29,23 @@ Download **SinHUD-v0.7.2.zip** from **Releases** on this repository. You will al
 
 F1 switches between SinHUD and the original HUD. F2 hides or restores the resource bars and training strip. F3 opens settings.
 
+## Language settings
+
+Press F3 and select Language at the bottom of the menu. Auto follows the game by default. Use Left or Right to choose a different language for SinHUD, then press F3 to save. Text supplied by the game stays in the game’s language.
+
+Arabic, Brazilian Portuguese, Bulgarian, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal), Romanian, Russian, Simplified Chinese, Spanish (Spain), Spanish (Latin America), Swedish, Thai, Traditional Chinese, Turkish, Ukrainian and Vietnamese.
+
+All translations are built into SinHUD.dll. If a character is missing from the game fonts, SinHUD tries installed Windows fonts.
+
 ## Gallery
 
-Screenshots are from development builds. Click any image for a larger view.
+Screenshots are from earlier builds. The Language row was added after the settings screenshot. Click any image for a larger view.
+
+### Inspect a Self-Service station
+
+[![Inspect a Self-Service station](images/04-self-service.png)](images/04-self-service.png)
+
+Aim at an occupied workstation to see the active model, task, allocated compute and session progress. Here OmniVision_V7 is using 555 CU for a Vision task. The monitor shows 20% for processing, while Session shows 27% for the full job, including upload, processing and download.
 
 ### Customize the HUD
 

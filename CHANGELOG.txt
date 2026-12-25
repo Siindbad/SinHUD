@@ -1,4 +1,12 @@
 SinHUD - Enhanced Hud
+0.8.1 | Language support
+
+- Added 30 languages and regional variants. Auto follows the game language.
+- Added an F3 language override for SinHUD labels.
+- Added fallback to game and installed Windows fonts for missing characters.
+- Improved detection of translated rack details.
+- Tested on AI Startup Simulator Beta 2.2.9 with MelonLoader 0.7.5.
+
 0.7.2 | Initial public beta package
 
 - Location, finances, facility level and context-sensitive temperatures.
