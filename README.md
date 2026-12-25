@@ -1,5 +1,7 @@
 # SinHUD - Enhanced Hud
 
+[**Download SinHUD-v0.7.2.zip**](https://github.com/Siindbad/SinHUD/releases/download/v0.7.2/SinHUD-v0.7.2.zip) · [Release notes](https://github.com/Siindbad/SinHUD/releases/tag/v0.7.2)
+
 **v0.7.2 · SIINDBAD · AI Startup Simulator**
 
 Check available compute, see how long training has left and inspect racks without leaving the floor. SinHUD is an unofficial HUD mod for AI Startup Simulator.
