@@ -1,4 +1,11 @@
 SinHUD - Enhanced Hud
+0.11.0 | Layout editor and operations
+
+- Open F3 and choose **Edit layout** to drag and resize 12 HUD groups with sample cards, snapping and keyboard controls.
+- Press **F4** for daily totals. Active Kyle jobs and empty shelves update independently.
+- Find your parked vehicle under the minimap. Check speed and fuel while driving.
+- Choose which power, research, delivery, commission and mail updates to show.
+
 0.8.1 | Language support
 
 - Added 30 languages and regional variants. Auto follows the game language.
@@ -18,3 +25,4 @@ SinHUD - Enhanced Hud
 - Rack shop leaves native backgrounds and price strips in place.
 - Adjustable scale, opacity, panel visibility, minimap tint and fades.
 - Optional single-player Sleep Anywhere, disabled by default.
+

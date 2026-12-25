@@ -1,72 +1,80 @@
+![SinHUD - Enhanced Hud for AI Startup Simulator, by SIINDBAD](images/sinhud.png)
+
 # SinHUD - Enhanced Hud
 
-[**Download SinHUD-v0.8.1.zip**](https://github.com/Siindbad/SinHUD/releases/download/v0.8.1/SinHUD-v0.8.1.zip) · [Release notes](https://github.com/Siindbad/SinHUD/releases/tag/v0.8.1)
+[**Download the latest release**](https://github.com/Siindbad/SinHUD/releases/latest) · [Installation](#install) · [Controls](#controls) · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3863053523) · [Changelog](CHANGELOG.txt)
 
-**v0.8.1 · SIINDBAD · AI Startup Simulator**
+See which Kyles are working, what needs restocking and how long training has left without walking back to a computer. SinHUD is an unofficial HUD mod for **AI Startup Simulator**.
 
-Check available compute, see how long training has left and inspect racks without leaving the floor. SinHUD is an unofficial HUD mod for AI Startup Simulator.
+Tested in single-player on **Beta 2.2.9** with Windows x64 and [MelonLoader 0.7.5](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5). Other game versions and multiplayer are unverified. Operations and Sleep Anywhere are single-player features.
 
-[![Inspect a rack](images/01-rack.png)](images/01-rack.png)
+## Make the HUD your own
 
-Aim at a rack to check the GPU count, compute and cooling. Here R432 is processing with 84 GPUs. The 95% CU reading at the top left is company-wide. The AI Lab strip shows time remaining in game days and hours.
+Press **F3** and choose **Edit layout**. Drag a card to move it, scroll to resize it, or use the arrow keys for fine adjustments. Cyan outlines the selected card. Nearby edges snap into alignment.
 
-## Install
+[![Full layout editor with the location card selected and the editing toolbar at the bottom](images/editor.png)](images/editor.png)
 
-SinHUD v0.8.1 supports 30 languages and regional variants. Tested in single-player on AI Startup Simulator Beta v2.2.9 with Windows x64 and MelonLoader v0.7.5. Multiplayer is unverified.
+*The editor uses sample data so you can place inactive cards. Click the image for a full-size view.*
 
-Already using SinHUD? Close the game and replace your old SinHUD.dll with the one from the new ZIP. Keep only one copy.
+Move training away from the left column or put shelf alerts where you like. **Reset** returns the selected group to automatic placement. **Reset all** restores the layout. **Cancel** undoes this editing session. **Save and close** keeps your changes.
 
-Download **SinHUD-v0.8.1.zip** from **Releases** on this repository. You will also need [MelonLoader v0.7.5](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5).
+## During the workday
 
-1. Back up your save. Install MelonLoader v0.7.5 for AI Startup Simulator.
-2. Launch the game once. Wait for setup to finish and close the game at the main menu.
-3. Extract SinHUD-v0.8.1.zip into a folder in Downloads.
-4. In your Steam Library, right-click AI Startup Simulator and choose Manage → Browse local files. Open the Mods folder beside the game executable.
-5. Copy only SinHUD.dll directly into Mods. Avoid the separate AppData mods folder.
-6. Launch the game, load a save and press F3. The SinHUD settings menu confirms the mod loaded.
+[![Daily totals, active Kyle jobs, empty shelves, the parked vehicle and the sleep shortcut](images/field-guide.png)](images/field-guide.png)
 
-## Controls
+- **F4** shows today's revenue, customers, requests and completions. Working Kyles have a separate card with their job, location and battery. It clears when everyone finishes.
+- **Stock** lists empty shelf slots by product until you restock. F4 leaves that list alone.
+- **Vehicles** show speed and fuel while driving. On foot, look under the minimap for distance and direction. With multiple vehicles, drive one to select it.
+- **AI Lab** shows the current epoch, progress and remaining game time. Check free CU, VRAM, power and hall temperature alongside it.
+- **Alerts** cover mail, deliveries, research, commissions, cooling and more. Choose what appears in F3.
 
-F1 switches between SinHUD and the original HUD. F2 hides or restores the resource bars and training strip. F3 opens settings.
+### Inspect equipment
 
-## Language settings
+[![Rack cooling, compute and GPUs beside the Self-Service session readout](images/inspection.png)](images/inspection.png)
 
-Press F3 and select Language at the bottom of the menu. Auto follows the game by default. Use Left or Right to choose a different language for SinHUD, then press F3 to save. Text supplied by the game stays in the game’s language.
-
-Arabic, Brazilian Portuguese, Bulgarian, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal), Romanian, Russian, Simplified Chinese, Spanish (Spain), Spanish (Latin America), Swedish, Thai, Traditional Chinese, Turkish, Ukrainian and Vietnamese.
-
-All translations are built into SinHUD.dll. If a character is missing from the game fonts, SinHUD tries installed Windows fonts.
-
-## Gallery
-
-Screenshots are from earlier builds. The Language row was added after the settings screenshot. Click any image for a larger view.
-
-### Inspect a Self-Service station
-
-[![Inspect a Self-Service station](images/04-self-service.png)](images/04-self-service.png)
-
-Aim at an occupied workstation to see the active model, task, allocated compute and session progress. Here OmniVision_V7 is using 555 CU for a Vision task. The monitor shows 20% for processing, while Session shows 27% for the full job, including upload, processing and download.
-
-### Customize the HUD
-
-[![Customize the HUD](images/02-settings.png)](images/02-settings.png)
-
-Press F3 to open settings. Use Up and Down to select a row, Left and Right to adjust it, then F3 to save and close. Home resets all settings. The arrow keys can also move your character.
+Aim at a rack to check its GPUs, compute and cooling. At a Self-Service station, **Session** covers upload, processing and download together. That percentage can differ from the processing step on the monitor.
 
 ### Sleep Anywhere
 
-[![Sleep Anywhere](images/03-sleep.png)](images/03-sleep.png)
+Optional and **off by default**. Enable **F3 → Gameplay → Sleep anywhere** in single-player. After closing, stand on foot with empty hands and release Shift, Ctrl and Alt. When **Sleep here** appears, hold **X** for two seconds to start the next day where you stood. Release early to cancel. This can trigger a save. The shortcut is unavailable if the game already uses X.
 
-After closing, look below the finances panel for the gold sleep reminder. This screenshot shows the default Sleep at home prompt.
+## Install
 
-Sleep Anywhere is optional and off by default. In single-player, enable it in F3 settings. After closing, stand on foot with empty hands and release Shift, Ctrl and Alt. When “Sleep here” appears, hold X for two seconds to end the day in place. Release early to cancel. This can trigger a save. The shortcut is unavailable if X is already bound in the game.
+**Updating?** Close the game and replace the existing `SinHUD.dll`. Keep only one copy.
 
-## Update or remove
+1. Back up your save. Install [MelonLoader 0.7.5](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5) for AI Startup Simulator.
+2. Launch the game once. Let setup finish, then close the game at the main menu.
+3. Open [Releases](https://github.com/Siindbad/SinHUD/releases/latest). Under **Assets**, download the **SinHUD** ZIP. GitHub's automatic source archives contain the showcase and documentation only.
+4. Extract the ZIP. In your Steam Library, right-click **AI Startup Simulator** and choose **Manage → Browse local files**.
+5. Copy **only `SinHUD.dll`** into the **Mods** folder beside `AI Startup Simulator.exe`. The separate AppData mods folder won't load this DLL.
+6. Load a save and press **F3** to check that SinHUD is running.
 
-Close the game first. To update, replace SinHUD.dll. To uninstall, remove just that DLL. If F3 does nothing, check that MelonLoader finished setup and that the DLL is directly inside the Steam game’s Mods folder.
+To uninstall, close the game and remove only `SinHUD.dll` from that folder.
+
+## Controls
+
+| Default | Action |
+| --- | --- |
+| **F1** | Switch between SinHUD and the original HUD |
+| **F2** | Toggle extras, including training, resources and operations |
+| **F3** | Open settings or save and close |
+| **F4** | Show or hide the daily summary |
+| **Hold X** | Sleep in place for the night when prompted |
+| **Esc** | Cancel layout edits or discard settings changes |
+
+<details>
+<summary><b>Settings, keyboard controls and 30 language options</b></summary>
+
+[![F3 settings with language, scale, opacity and panel fades](images/settings.png)](images/settings.png)
+
+This settings screenshot is from v0.10.0. Under **General**, **Language → Auto** follows the game. Change it to override SinHUD labels. Game-supplied text stays in the game's language. Short localized hints replace longer English help in other languages.
+
+Use **Shortcuts** to reassign F1, F2 and F4. F3 stays reserved. In the editor, Page Up and Page Down select cards, minus and equals resize, and arrows move the selection. The game clock continues while settings are open.
+
+Arabic, Brazilian Portuguese, Bulgarian, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal), Romanian, Russian, Simplified Chinese, Spanish (Spain), Spanish (Latin America), Swedish, Thai, Traditional Chinese, Turkish, Ukrainian and Vietnamese.
+
+</details>
 
 ## Feedback
 
-Report issues with the game version, HUD scale, screen resolution and steps to reproduce. Include a screenshot if something overlaps.
-
-[Changelog](CHANGELOG.txt)
+[Report a bug or suggest a feature](https://github.com/Siindbad/SinHUD/issues) or [join the Steam discussion](https://steamcommunity.com/app/5178270/discussions/0/613216824214013537/). For layout issues, include a screenshot, resolution, HUD scale, language and both version numbers.
