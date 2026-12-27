@@ -1,7 +1,7 @@
 # SinHUD gallery
 
-[Layout editor](editor.png) · [Daily operations](field-guide.png) · [Equipment inspection](inspection.png) · [Settings](settings.png) · [Sleep Anywhere](sleep.png)
+[Settings](SinHUD-F3.gif) · [Edit layout](SinHUD-Layout.gif) · [Reports](SinHUD-F4.gif) · [Rack inspection](SinHUD-Racks.gif) · [Training](SinHUD-Training.gif) · [Commissions](SinHUD-Commissions.gif) · [Notifications](SinHUD-Notifications.gif)
 
-The editor displays sample data. The settings image shows v0.10.0. Inspection details are from earlier builds.
+[Facility](SinHUD-Facility.png) · [Kyle](SinHUD-Kyle.png) · [Self-Service](SinHUD-Self-Service.png) · [Vehicle](SinHUD-Vehicle.png)
 
-[Installation and controls](../README.md)
+The examples use sample readings. [Installation and controls](../README.md)
