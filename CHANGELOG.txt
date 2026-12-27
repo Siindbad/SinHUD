@@ -1,4 +1,12 @@
 SinHUD - Enhanced Hud
+0.15.5 | Reports, commissions and F3 settings
+
+- Press **F4** to cycle through Overview, Income, Expenses, Resources and AI Services. Press it once more to close. Reports open only on demand.
+- Track active commissions on their own card. Service jobs separate time elapsed from requests served. Calculations show the current run's ETA separately from the contract deadline.
+- Open **F3** for nine settings categories, including **Edit layout** controls and a dedicated **Updates** page. Drag and resize cards with alignment guides.
+- See Kyle tasks and battery levels, rack capacity, training progress, mail and low stock. An orange **Awaiting placement** label indicates a worker carrying a chassis for its assigned rack.
+- SinHUD can check GitHub daily and show a 30-second update notice. Downloads and installation stay manual.
+
 0.11.0 | Layout editor and operations
 
 - Open F3 and choose **Edit layout** to drag and resize 12 HUD groups with sample cards, snapping and keyboard controls.
@@ -25,4 +33,5 @@ SinHUD - Enhanced Hud
 - Rack shop leaves native backgrounds and price strips in place.
 - Adjustable scale, opacity, panel visibility, minimap tint and fades.
 - Optional single-player Sleep Anywhere, disabled by default.
+
 
