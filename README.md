@@ -14,7 +14,9 @@ Press **F4** to cycle through **Overview → Income → Expenses → Resources �
 
 *These previews use sample readings. The lists beside the cards are visual guides. Select any image to enlarge it.*
 
-**Resources** breaks down CU and VRAM by workload. **AI Services** shows subscribers, daily subscription revenue and scaling for each plan. Free also shows whether ads are on. Shared CU and VRAM cover all plans. Orange flags a scaling limit or a resource shortfall. A fully allocated bar can still be healthy.
+**Resources** shows how much CU and VRAM each workload uses. Match the colored segments to the rows below the bars. Dark gray shows free capacity, red marks offline capacity and amber shows capacity lost to limited cooling.
+
+**AI Services** shows subscribers, daily subscription revenue and scaling for each plan. Free also shows whether ads are on. Shared CU and VRAM cover all plans. Orange flags a scaling limit or a resource shortfall. A fully allocated bar can still be healthy.
 
 ## Around the facility
 
@@ -26,7 +28,7 @@ Press **F4** to cycle through **Overview → Income → Expenses → Resources �
 | AI Lab | Commissions |
 | --- | --- |
 | [![Training pauses, resumes and finishes](images/SinHUD-Training.gif)](images/SinHUD-Training.gif) | [![Service, calculation, project and model delivery cards](images/SinHUD-Commissions.gif)](images/SinHUD-Commissions.gif) |
-| Follow the current epoch and time remaining. When training finishes, review the result in AI Lab. | Track service targets, run ETAs and contract deadlines. Both active jobs stay visible together. The card shrinks when one finishes. |
+| Follow the current epoch and time remaining. When training finishes, review the result in AI Lab. | Each job shows its grade and type beside its name. Compare the service target with the share served, or check a calculation’s ETA. Both active jobs stay visible together. |
 
 *Training is sped up. The commission preview shows different combinations of active jobs.*
 
@@ -50,7 +52,7 @@ Choose which cards appear, change their size and adjust background opacity. **Ed
 
 - **General** offers 30 languages. Auto follows your game language.
 - **Gameplay** includes Sleep Anywhere. It starts off disabled. Enable it in single-player, then hold **X** for two seconds when prompted.
-- **Updates** can check GitHub daily and show a 30-second notice. Downloads and installation stay manual.
+- **Updates** can check GitHub every six hours and show a 30-second notice. Downloads and installation stay manual.
 
 ## Edit your layout
 

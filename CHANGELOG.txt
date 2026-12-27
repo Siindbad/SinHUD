@@ -1,4 +1,11 @@
 SinHUD - Enhanced Hud
+0.15.15 | Resource usage and commission badges
+
+- **F4 Resources** now shows which workloads use your CU and VRAM. Match each colored segment to the rows below. AI Lab usage now follows the game's Resource Monitor.
+- **Commissions** have clearer grade badges and a consistent layout for one or two jobs. Service jobs show the target first, then the share served. A green Live label marks an active service.
+- **Paired readings** use a steady vertical divider throughout the HUD.
+- **Update checks** run every six hours when enabled. You can still check manually in F3.
+
 0.15.8 | Commissions and AI Services
 
 - **Commissions** now shows both active jobs together. Each keeps its own timing and progress. When one finishes, the card shrinks back to a single job.
