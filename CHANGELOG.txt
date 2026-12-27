@@ -1,4 +1,10 @@
 SinHUD - Enhanced Hud
+0.15.8 | Commissions and AI Services
+
+- **Commissions** now shows both active jobs together. Each keeps its own timing and progress. When one finishes, the card shrinks back to a single job.
+- **F4** steps through your enabled AI Services plans. Each has a colored heading, subscriber count, daily subscription revenue and scaling status. Free also shows whether ads are on. CU and VRAM are shared across plans.
+- **HUD icons** have extra protection against disappearing during play. The fuel and mail cards can restore missing icons when they refresh.
+
 0.15.5 | Reports, commissions and F3 settings
 
 - Press **F4** to cycle through Overview, Income, Expenses, Resources and AI Services. Press it once more to close. Reports open only on demand.

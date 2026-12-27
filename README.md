@@ -8,13 +8,13 @@
 
 ## F4 · Your business at a glance
 
-Press **F4** to cycle through **Overview → Income → Expenses → Resources → AI Services**. One more press closes the report and leaves the power strip visible where available.
+Press **F4** to cycle through **Overview → Income → Expenses → Resources → AI Services**. On AI Services, keep pressing **F4** to see each enabled plan. Press it again after the last plan to close the report.
 
 [![F4 cycles through five business pages and returns to the compact HUD](images/SinHUD-F4.gif)](images/SinHUD-F4.gif)
 
 *These previews use sample readings. The lists beside the cards are visual guides. Select any image to enlarge it.*
 
-**Resources** breaks down CU and VRAM by workload. **AI Services** compares current demand with your scaling target. Orange flags a scaling limit or a resource shortfall. A fully allocated bar can still be healthy.
+**Resources** breaks down CU and VRAM by workload. **AI Services** shows subscribers, daily subscription revenue and scaling for each plan. Free also shows whether ads are on. Shared CU and VRAM cover all plans. Orange flags a scaling limit or a resource shortfall. A fully allocated bar can still be healthy.
 
 ## Around the facility
 
@@ -26,9 +26,9 @@ Press **F4** to cycle through **Overview → Income → Expenses → Resources �
 | AI Lab | Commissions |
 | --- | --- |
 | [![Training pauses, resumes and finishes](images/SinHUD-Training.gif)](images/SinHUD-Training.gif) | [![Service, calculation, project and model delivery cards](images/SinHUD-Commissions.gif)](images/SinHUD-Commissions.gif) |
-| Follow the current epoch and time remaining. When training finishes, review the result in AI Lab. | Track service targets, run ETAs and contract deadlines. Active jobs rotate every eight seconds. |
+| Follow the current epoch and time remaining. When training finishes, review the result in AI Lab. | Track service targets, run ETAs and contract deadlines. Both active jobs stay visible together. The card shrinks when one finishes. |
 
-*Training and commission rotation are sped up for the previews.*
+*Training is sped up. The commission preview shows different combinations of active jobs.*
 
 ## During the workday
 
@@ -79,7 +79,7 @@ To uninstall, close the game and remove `SinHUD.dll`. Multiplayer and other game
 | **F1** | Switch between SinHUD and the original HUD |
 | **F2** | Show or hide extra panels |
 | **F3** | Open settings or save and close |
-| **F4** | Cycle through the five business pages, then close |
+| **F4** | Cycle through reports and enabled AI Services plans, then close |
 | **PgUp / PgDn** | Change settings categories or select a layout card |
 | **Esc** | Cancel edits |
 | **Hold X** | Sleep in place when prompted |
