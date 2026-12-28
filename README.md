@@ -29,8 +29,12 @@ The local power row appears with F4 closed and on **Resources**. Power and cooli
 
 | AI Lab | Commissions |
 | --- | --- |
-| [![Training pauses, resumes and finishes](images/SinHUD-Training.gif)](images/SinHUD-Training.gif) | [![Service, calculation, project and model delivery cards](images/SinHUD-Commissions.gif)](images/SinHUD-Commissions.gif) |
+| [![Training pauses, resumes and finishes](images/SinHUD-Training.gif)](images/SinHUD-Training.gif) | [![Commissions with separate CV, IMG and LLM progress columns](images/SinHUD-Commissions.gif)](images/SinHUD-Commissions.gif) |
 | Follow the epoch and ETA. Paused training shows **Waiting for CU/VRAM**. Review the finished model in AI Lab. | Each job shows its grade and type beside its name. Compare the service target with the share served, or check a calculation’s ETA. Both active jobs stay visible together. |
+
+**Project commissions** show all roles at once. In the preview, \`Roles 1 | 3\` means one of three roles has finished. CV is complete at 100%, IMG is at 32% and LLM is at 18%. The bottom bar tracks the whole project.
+
+Cyan labels show assigned roles, mint means complete and amber means a model is missing. A white dash means progress is unavailable.
 
 *Training is sped up. The commission preview shows different combinations of active jobs.*
 
@@ -50,12 +54,13 @@ The local power row appears with F4 closed and on **Resources**. Power and cooli
 
 Choose which cards appear, change their size and adjust background opacity. **Edit layout** lets you drag individual cards and scroll to resize them. The game clock keeps running while settings are open.
 
-[![All ten settings categories, including local diagnostics and support links](images/SinHUD-F3.gif)](images/SinHUD-F3.gif)
+[![All ten settings categories, including the game version and Steam branch on Updates](images/SinHUD-F3.gif)](images/SinHUD-F3.gif)
 
 - **General** offers 30 languages. Auto follows your game language.
 - **Vehicle** lets you turn off **Square minimap** to restore the circular map. The setting carries over your previous minimap tint preference.
 - **Gameplay** includes Sleep Anywhere. It starts off disabled. Enable it in single-player, then hold **X** for two seconds when prompted.
-- **Updates** can check GitHub every six hours and show a 30-second notice. Downloads and installation stay manual.
+- **Updates** shows your game version and Steam branch alongside the installed SinHUD version. Look here when reporting a compatibility issue. If Steam is unavailable, reopen the page once it reconnects.
+- Automatic checks still look for the latest public GitHub release every six hours. The branch label is informational. Downloads and installation stay manual.
 
 ## Edit your layout
 

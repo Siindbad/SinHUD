@@ -1,4 +1,9 @@
 SinHUD - Enhanced Hud
+0.15.29 | Commission improvements and game detection
+
+- **Project commissions** now show all roles side by side with individual percentages and fixed dividers. Cyan means assigned, mint means complete and amber means a model is missing.
+- **F3 → Updates** now shows the game version and Steam branch. This information stays local. Update checks still use the latest public GitHub release.
+
 0.15.26 | Support changes
 
 - Removed built-in bug reporting for now to keep SinHUD focused on the HUD and gameplay improvements.
