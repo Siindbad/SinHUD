@@ -1,4 +1,12 @@
 SinHUD - Enhanced Hud
+0.15.26 | Support changes
+
+- Removed built-in bug reporting for now to keep SinHUD focused on the HUD and gameplay improvements.
+- Added direct links to GitHub Issues and the Steam discussion under **F3 → Support**.
+- Moved optional local diagnostic logging to **Support**. It remains off by default.
+
+Built-in reporting may return in a future update as SinHUD grows. Feedback and bug reports are always welcome through GitHub and Steam.
+
 0.15.25 | Square minimap, restockers and private reports
 
 - **Square minimap** keeps distant vehicle markers visible along the edges and puts north in a high-contrast tab. The parked vehicle card sits flush below the map at its default size and position. Prefer the circle? Turn off **Square minimap** in **F3 → Vehicle**.

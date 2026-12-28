@@ -1,6 +1,6 @@
 [![SinHUD • Enhanced HUD for AI Startup Simulator by SIINDBAD](images/banner.png)](images/banner.png)
 
-[**Download the latest release**](https://github.com/Siindbad/SinHUD/releases/latest) · [Install](#install) · [Controls](#controls) · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3863053523) · [Report a bug](#private-reports)
+[**Download the latest release**](https://github.com/Siindbad/SinHUD/releases/latest) · [Install](#install) · [Controls](#controls) · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3863053523) · [Support](#support)
 
 **SinHUD** is an unofficial HUD for **AI Startup Simulator**. Check how much VRAM you have left, see when a commission ends and catch empty shelves while you work.
 
@@ -50,7 +50,7 @@ The local power row appears with F4 closed and on **Resources**. Power and cooli
 
 Choose which cards appear, change their size and adjust background opacity. **Edit layout** lets you drag individual cards and scroll to resize them. The game clock keeps running while settings are open.
 
-[![All ten settings categories, including the Support dropdown and preview](images/SinHUD-F3.gif)](images/SinHUD-F3.gif)
+[![All ten settings categories, including local diagnostics and support links](images/SinHUD-F3.gif)](images/SinHUD-F3.gif)
 
 - **General** offers 30 languages. Auto follows your game language.
 - **Vehicle** lets you turn off **Square minimap** to restore the circular map. The setting carries over your previous minimap tint preference.
@@ -85,22 +85,18 @@ To uninstall, close the game and remove `SinHUD.dll`. Multiplayer and other game
 | **F2** | Show or hide extra panels |
 | **F3** | Open settings or save and close |
 | **F4** | Cycle through reports and enabled AI Services plans, then close |
-| **PgUp / PgDn** | Change settings categories, page through report details or select a layout card |
+| **PgUp / PgDn** | Change settings categories or select a layout card |
 | **Esc** | Close an open dropdown or cancel edits |
 | **Hold X** | Sleep in place when prompted |
 
 Reassign F1, F2 and F4 under **Shortcuts**. F3 stays reserved for settings.
 
-## Private reports
+## Support
 
-Open **F3 → Support**, choose a **Category** and optionally an **Area**. Leave Area on **General** if you’re unsure. Choose **Preview**, then **Send report** to create a private GitHub issue through `reports.sinhud.dev`. No GitHub account is needed. Keep the report number if you want to follow up.
+Open **F3 → Support** to visit [GitHub Issues](https://github.com/Siindbad/SinHUD/issues) or the [Steam discussion](https://steamcommunity.com/app/5178270/discussions/0/613216824214013537/) in your browser. Both are public. SinHUD no longer submits reports in-game.
 
-[![Support preview with a category, affected area and optional diagnostics](images/SinHUD-Support.png)](images/SinHUD-Support.png)
+[![F3 Support with diagnostic logging off and links to GitHub Issues and Steam](images/SinHUD-Support.png)](images/SinHUD-Support.png)
 
-**Include diagnostics** starts on. The preview includes game and mod versions, resolution, HUD scale, language, play mode, 23 settings and up to 100 recent SinHUD events, including warnings and error categories. Use **PgUp / PgDn** or scroll over the preview to check the details.
+Tell us what happened, what you expected and how to reproduce it. Include your game and SinHUD versions. For layout problems, a screenshot, resolution, HUD scale and language help too.
 
-Turn it off to send only the two selections and a random report ID. No log files or screenshots are attached. **General → Diagnostic logging** is separate, defaults off and can stay off when reporting.
-
-## Feedback
-
-For screenshots or a written description, use a public channel. [Open a public issue](https://github.com/Siindbad/SinHUD/issues) or [join the Steam discussion](https://steamcommunity.com/app/5178270/discussions/0/613216824214013537/). For layout problems, include your resolution, HUD scale, language, game and mod versions, and a screenshot.
+**Diagnostic logging** is off by default. For extra troubleshooting detail, turn it on under **F3 → Support**, save, reproduce the problem and turn it off again. The log stays in \`MelonLoader/Latest.log\` inside the game folder. Check any excerpts for personal information before sharing them.
