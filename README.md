@@ -1,6 +1,6 @@
 [![SinHUD • Enhanced HUD for AI Startup Simulator by SIINDBAD](images/banner.png)](images/banner.png)
 
-[**Download the latest release**](https://github.com/Siindbad/SinHUD/releases/latest) · [Install](#install) · [Controls](#controls) · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3863053523) · [Report a bug](https://github.com/Siindbad/SinHUD/issues)
+[**Download the latest release**](https://github.com/Siindbad/SinHUD/releases/latest) · [Install](#install) · [Controls](#controls) · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3863053523) · [Report a bug](#private-reports)
 
 **SinHUD** is an unofficial HUD for **AI Startup Simulator**. Check how much VRAM you have left, see when a commission ends and catch empty shelves while you work.
 
@@ -16,7 +16,9 @@ Press **F4** to cycle through **Overview → Income → Expenses → Resources �
 
 **Resources** shows how much CU and VRAM each workload uses. Match the colored segments to the rows below the bars. Dark gray shows free capacity, red marks offline capacity and amber shows capacity lost to limited cooling.
 
-**AI Services** shows subscribers, daily subscription revenue and scaling for each plan. Free also shows whether ads are on. Shared CU and VRAM cover all plans. Orange flags a scaling limit or a resource shortfall. A fully allocated bar can still be healthy.
+**AI Services** shows subscribers, daily subscription revenue and scaling for each plan. Free also shows whether ads are on. Shared CU and VRAM cover all plans. Orange highlights the affected reading. Check **Plan limit** for users above the cap, **Scaling blocked** for a scaling issue, or **Shared shortfall** for missing resources across plans.
+
+The local power row appears with F4 closed and on **Resources**. Power and cooling alerts follow your Alerts setting on every page.
 
 ## Around the facility
 
@@ -28,7 +30,7 @@ Press **F4** to cycle through **Overview → Income → Expenses → Resources �
 | AI Lab | Commissions |
 | --- | --- |
 | [![Training pauses, resumes and finishes](images/SinHUD-Training.gif)](images/SinHUD-Training.gif) | [![Service, calculation, project and model delivery cards](images/SinHUD-Commissions.gif)](images/SinHUD-Commissions.gif) |
-| Follow the current epoch and time remaining. When training finishes, review the result in AI Lab. | Each job shows its grade and type beside its name. Compare the service target with the share served, or check a calculation’s ETA. Both active jobs stay visible together. |
+| Follow the epoch and ETA. Paused training shows **Waiting for CU/VRAM**. Review the finished model in AI Lab. | Each job shows its grade and type beside its name. Compare the service target with the share served, or check a calculation’s ETA. Both active jobs stay visible together. |
 
 *Training is sped up. The commission preview shows different combinations of active jobs.*
 
@@ -41,16 +43,17 @@ Press **F4** to cycle through **Overview → Income → Expenses → Resources �
 
 | Notifications | Vehicle |
 | --- | --- |
-| [![Mail, stock warnings and the optional sleep shortcut](images/SinHUD-Notifications.gif)](images/SinHUD-Notifications.gif) | [![Speed and fuel while driving, distance and direction when parked](images/SinHUD-Vehicle.png)](images/SinHUD-Vehicle.png) |
-| Check unread mail and see which products need restocking. | Monitor speed and fuel, then follow the locator back to your parked vehicle. |
+| [![Mail, active employee restockers and the optional sleep shortcut](images/SinHUD-Notifications.gif)](images/SinHUD-Notifications.gif) | [![Square minimap with a north marker, parked vehicle locator and driving strip](images/SinHUD-Vehicle.png)](images/SinHUD-Vehicle.png) |
+| See empty shelves and what each employee restocker is doing. Idle staff disappear. Kyle stays in Operations. | The parked locator joins the square minimap at its default size and position. Move or resize it to separate the two. |
 
 ## F3 · Make it yours
 
 Choose which cards appear, change their size and adjust background opacity. **Edit layout** lets you drag individual cards and scroll to resize them. The game clock keeps running while settings are open.
 
-[![All nine settings categories, including Gameplay, Shortcuts and Updates](images/SinHUD-F3.gif)](images/SinHUD-F3.gif)
+[![All ten settings categories, including the Support dropdown and preview](images/SinHUD-F3.gif)](images/SinHUD-F3.gif)
 
 - **General** offers 30 languages. Auto follows your game language.
+- **Vehicle** lets you turn off **Square minimap** to restore the circular map. The setting carries over your previous minimap tint preference.
 - **Gameplay** includes Sleep Anywhere. It starts off disabled. Enable it in single-player, then hold **X** for two seconds when prompted.
 - **Updates** can check GitHub every six hours and show a 30-second notice. Downloads and installation stay manual.
 
@@ -82,12 +85,22 @@ To uninstall, close the game and remove `SinHUD.dll`. Multiplayer and other game
 | **F2** | Show or hide extra panels |
 | **F3** | Open settings or save and close |
 | **F4** | Cycle through reports and enabled AI Services plans, then close |
-| **PgUp / PgDn** | Change settings categories or select a layout card |
-| **Esc** | Cancel edits |
+| **PgUp / PgDn** | Change settings categories, page through report details or select a layout card |
+| **Esc** | Close an open dropdown or cancel edits |
 | **Hold X** | Sleep in place when prompted |
 
 Reassign F1, F2 and F4 under **Shortcuts**. F3 stays reserved for settings.
 
+## Private reports
+
+Open **F3 → Support**, choose a **Category** and optionally an **Area**. Leave Area on **General** if you’re unsure. Choose **Preview**, then **Send report** to create a private GitHub issue through `reports.sinhud.dev`. No GitHub account is needed. Keep the report number if you want to follow up.
+
+[![Support preview with a category, affected area and optional diagnostics](images/SinHUD-Support.png)](images/SinHUD-Support.png)
+
+**Include diagnostics** starts on. The preview includes game and mod versions, resolution, HUD scale, language, play mode, 23 settings and up to 100 recent SinHUD events, including warnings and error categories. Use **PgUp / PgDn** or scroll over the preview to check the details.
+
+Turn it off to send only the two selections and a random report ID. No log files or screenshots are attached. **General → Diagnostic logging** is separate, defaults off and can stay off when reporting.
+
 ## Feedback
 
-[Open an issue](https://github.com/Siindbad/SinHUD/issues) or [join the Steam discussion](https://steamcommunity.com/app/5178270/discussions/0/613216824214013537/). For layout problems, include your resolution, HUD scale, language, game and mod versions, and a screenshot.
+For screenshots or a written description, use a public channel. [Open a public issue](https://github.com/Siindbad/SinHUD/issues) or [join the Steam discussion](https://steamcommunity.com/app/5178270/discussions/0/613216824214013537/). For layout problems, include your resolution, HUD scale, language, game and mod versions, and a screenshot.

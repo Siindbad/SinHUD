@@ -1,4 +1,13 @@
 SinHUD - Enhanced Hud
+0.15.25 | Square minimap, restockers and private reports
+
+- **Square minimap** keeps distant vehicle markers visible along the edges and puts north in a high-contrast tab. The parked vehicle card sits flush below the map at its default size and position. Prefer the circle? Turn off **Square minimap** in **F3 → Vehicle**.
+- **Stock** shows employee restockers fetching shipments, retrieving stock and filling shelves. Each row clears when the employee goes idle. Kyle stays in Operations.
+- **Resource warnings** distinguish plan limits, blocked scaling and CU or VRAM shortfalls in AI Services. Paused AI Lab training shows **Waiting for CU/VRAM** in place of the ETA.
+- **Power** appears when F4 is closed and on Resources. Power and cooling alerts can still appear on any page.
+- **F3 → Support** lets you send a private report without typing or signing in to GitHub. Choose a category and an optional area, then review the report before sending.
+- **General → Diagnostic logging** controls extra local troubleshooting details. SinHUD also reuses resource readings and does less repeated work when refreshing F4 and interaction controls.
+
 0.15.15 | Resource usage and commission badges
 
 - **F4 Resources** now shows which workloads use your CU and VRAM. Match each colored segment to the rows below. AI Lab usage now follows the game's Resource Monitor.
