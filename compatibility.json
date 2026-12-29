@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "builds": [
+    {
+      "branch": "Stable",
+      "game": "2.2.9",
+      "build": 27674014,
+      "tag": "v0.15.29",
+      "sha256": "c7fb721153665e80d0985bfb5e40b2708bd40882e0e47af350d10d00f2fc4785"
+    },
+    {
+      "branch": "Beta",
+      "game": "2.2.10",
+      "build": 27752246,
+      "tag": "v0.15.34",
+      "sha256": "e6d051f82833de3ecbb248e6184e34e7eac21df8a86889d66f5111eae33f4674"
+    }
+  ]
+}
