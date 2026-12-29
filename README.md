@@ -1,10 +1,21 @@
 [![SinHUD • Enhanced HUD for AI Startup Simulator by SIINDBAD](images/banner.png)](images/banner.png)
 
-[**Download the latest release**](https://github.com/Siindbad/SinHUD/releases/latest) · [Install](#install) · [Controls](#controls) · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3863053523) · [Support](#support)
+[**Choose your download**](#downloads) · [Install](#install) · [Controls](#controls) · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3863053523) · [Support](#support)
 
 **SinHUD** is an unofficial HUD for **AI Startup Simulator**. Check how much VRAM you have left, see when a commission ends and catch empty shelves while you work.
 
-**Playtest environment** · Windows x64 · Beta 2.2.9 · MelonLoader 0.7.5 · Single-player
+## Downloads
+
+Choose the row that matches your game in Steam. Open the release and download the named ZIP under **Assets**. The source archives contain the showcase and documentation only.
+
+| Steam branch | SinHUD release | ZIP |
+| --- | --- | --- |
+| Stable 2.2.9 | [v0.15.29](https://github.com/Siindbad/SinHUD/releases/tag/v0.15.29) | `SinHUD-v0.15.29-Stable-v2.2.9.zip` |
+| Beta 2.2.10 | [v0.15.35 pre-release](https://github.com/Siindbad/SinHUD/releases/tag/v0.15.35) | `SinHUD-v0.15.35-Beta-v2.2.10.zip` |
+
+Windows x64 · MelonLoader 0.7.5 · Single-player
+
+**Already using v0.15.34 on Beta?** Open **F3 → Updates → Check now** to find v0.15.35. Close the game and replace your existing `SinHUD.dll`. Keep just one copy.
 
 ## F4 · Your business at a glance
 
@@ -50,6 +61,8 @@ Cyan labels show assigned roles, mint means complete and amber means a model is 
 | [![Mail, active employee restockers and the optional sleep shortcut](images/SinHUD-Notifications.gif)](images/SinHUD-Notifications.gif) | [![Square minimap with a north marker, parked vehicle locator and driving strip](images/SinHUD-Vehicle.png)](images/SinHUD-Vehicle.png) |
 | See empty shelves and what each employee restocker is doing. Idle staff disappear. Kyle stays in Operations. | The parked locator joins the square minimap at its default size and position. Move or resize it to separate the two. |
 
+*The notification and settings animations show Stable v0.15.29 controls. See the [Beta changes](#beta-changes) for the new sleep picker and update checker.*
+
 ## F3 · Make it yours
 
 Choose which cards appear, change their size and adjust background opacity. **Edit layout** lets you drag individual cards and scroll to resize them. The game clock keeps running while settings are open.
@@ -58,9 +71,19 @@ Choose which cards appear, change their size and adjust background opacity. **Ed
 
 - **General** offers 30 languages. Auto follows your game language.
 - **Vehicle** lets you turn off **Square minimap** to restore the circular map. The setting carries over your previous minimap tint preference.
-- **Gameplay** includes Sleep Anywhere. It starts off disabled. Enable it in single-player, then hold **X** for two seconds when prompted.
+- **Gameplay** includes Sleep Anywhere. It starts off disabled. Enable it in single-player, then follow the controls for your branch below.
 - **Updates** shows your game version and Steam branch alongside the installed SinHUD version. Look here when reporting a compatibility issue. If Steam is unavailable, reopen the page once it reconnects.
-- Automatic checks still look for the latest public GitHub release every six hours. The branch label is informational. Downloads and installation stay manual.
+- With automatic checks enabled, SinHUD checks GitHub every six hours. Stable v0.15.29 checks the latest regular release. Downloads and installation are manual.
+
+### Beta changes
+
+**Updates in v0.15.35** checks the [compatibility list](compatibility.json) for your branch, game version and Steam build. **View release** opens the matching GitHub page. **Compatibility pending** means there’s no verified match yet. Check again after the new build has been tested.
+
+[![Sample Beta Updates panel showing v0.15.35 as the latest compatible release](images/SinHUD-Beta-Updates.png)](images/SinHUD-Beta-Updates.png)
+
+**Sleep Anywhere** is optional and off by default. Enable it under **F3 → Gameplay**. Stand on foot with empty hands and press **X** once. Choose **1**, **3** or **6 hours**, or **Until morning**. Press **Esc** to cancel. Ending the day can trigger a save.
+
+**Pause at 08:00** is experimental and only applies to **Until morning**. Press **X** at **Open Store** to open the store and resume time. If the game refuses, press **X** again at **Resume time**.
 
 ## Edit your layout
 
@@ -75,7 +98,7 @@ Choose **Save and close** to keep your layout, or **Cancel** to undo this editin
 ## Install
 
 1. Back up your save and install [MelonLoader 0.7.5](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5). Launch the game once, let setup finish and close the game.
-2. Open [Releases](https://github.com/Siindbad/SinHUD/releases/latest) and download the SinHUD ZIP under **Assets**. Extract the archive.
+2. Extract the ZIP for your [Steam branch](#downloads).
 3. In Steam, right-click **AI Startup Simulator** and choose **Manage → Browse local files**.
 4. Copy only `SinHUD.dll` into the `Mods` folder beside `AI Startup Simulator.exe`. Keep one copy.
 5. Load your save and press **F3** to open settings.
@@ -92,7 +115,8 @@ To uninstall, close the game and remove `SinHUD.dll`. Multiplayer and other game
 | **F4** | Cycle through reports and enabled AI Services plans, then close |
 | **PgUp / PgDn** | Change settings categories or select a layout card |
 | **Esc** | Close an open dropdown or cancel edits |
-| **Hold X** | Sleep in place when prompted |
+| **Hold X** on Stable | Hold for two seconds when prompted to sleep in place |
+| **Press X** on Beta | Open the sleep picker or act on the morning prompt |
 
 Reassign F1, F2 and F4 under **Shortcuts**. F3 stays reserved for settings.
 

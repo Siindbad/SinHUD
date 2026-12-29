@@ -1,4 +1,14 @@
 SinHUD - Enhanced Hud
+0.15.35 | Beta 2.2.10 | Compatibility list
+
+- F3 checks the verified Steam build against the public compatibility list and confirms the release tag, channel, ZIP name and digest before recommending a download.
+- This allows new builds to be listed after testing, including a move from Beta to Stable.
+
+0.15.34 | Beta 2.2.10 | Sleep and updates
+
+- Added branch-specific update checks and direct links to compatible releases.
+- Press X once to choose a nap or sleep until morning. The optional 08:00 pause offers Open Store.
+
 0.15.29 | Commission improvements and game detection
 
 - **Project commissions** now show all roles side by side with individual percentages and fixed dividers. Cyan means assigned, mint means complete and amber means a model is missing.
