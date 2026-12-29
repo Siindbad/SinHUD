@@ -85,6 +85,10 @@ Choose which cards appear, change their size and adjust background opacity. **Ed
 
 **Pause at 08:00** is experimental and only applies to **Until morning**. Press **X** at **Open Store** to open the store and resume time. If the game refuses, press **X** again at **Resume time**.
 
+[![Beta sleep picker showing Pause at 08:00, Until morning and the green Open Store prompt](images/SinHUD-Sleep-Picker.gif)](images/SinHUD-Sleep-Picker.gif)
+
+*Beta 2.2.10 preview with sample times. The animation shows a successful store opening.*
+
 ## Edit your layout
 
 Open **F3 → Edit layout**. Drag a card until the cyan guides line up, then scroll over it to resize in 5% steps. Green outlines the card under your pointer. Cyan marks the selection.
