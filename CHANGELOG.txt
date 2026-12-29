@@ -1,4 +1,8 @@
 SinHUD - Enhanced Hud
+0.15.36 | Beta 2.2.10 | 08:00 Pause Hotfix
+
+- Restored the 08:00 pause and Open Store prompt when reloading a save made during that pause on the same PC. Earlier saves have no local pause record.
+
 0.15.35 | Beta 2.2.10 | Compatibility list
 
 - F3 checks the verified Steam build against the public compatibility list and confirms the release tag, channel, ZIP name and digest before recommending a download.

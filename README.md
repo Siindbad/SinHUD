@@ -11,11 +11,11 @@ Choose the row that matches your game in Steam. Open the release and download th
 | Steam branch | SinHUD release | ZIP |
 | --- | --- | --- |
 | Stable 2.2.9 | [v0.15.29](https://github.com/Siindbad/SinHUD/releases/tag/v0.15.29) | `SinHUD-v0.15.29-Stable-v2.2.9.zip` |
-| Beta 2.2.10 | [v0.15.35 pre-release](https://github.com/Siindbad/SinHUD/releases/tag/v0.15.35) | `SinHUD-v0.15.35-Beta-v2.2.10.zip` |
+| Beta 2.2.10 | [v0.15.36 Hotfix](https://github.com/Siindbad/SinHUD/releases/tag/v0.15.36) | `SinHUD-v0.15.36-Beta-v2.2.10.zip` |
 
 Windows x64 · MelonLoader 0.7.5 · Single-player
 
-**Already using v0.15.34 on Beta?** Open **F3 → Updates → Check now** to find v0.15.35. Close the game and replace your existing `SinHUD.dll`. Keep just one copy.
+**Already using v0.15.34 or v0.15.35 on Beta?** Open **F3 → Updates → Check now** to find v0.15.36. Close the game and replace your existing `SinHUD.dll`. Keep just one copy.
 
 ## F4 · Your business at a glance
 
@@ -77,13 +77,15 @@ Choose which cards appear, change their size and adjust background opacity. **Ed
 
 ### Beta changes
 
-**Updates in v0.15.35** checks the [compatibility list](compatibility.json) for your branch, game version and Steam build. **View release** opens the matching GitHub page. **Compatibility pending** means there’s no verified match yet. Check again after the new build has been tested.
+**F3 → Updates** checks the [compatibility list](compatibility.json) for your branch, game version and Steam build. **View release** opens the matching GitHub page. **Compatibility pending** means there’s no verified match yet. Check again after the new build has been tested.
 
-[![Sample Beta Updates panel showing v0.15.35 as the latest compatible release](images/SinHUD-Beta-Updates.png)](images/SinHUD-Beta-Updates.png)
+[![Example of the Beta Updates panel in v0.15.35](images/SinHUD-Beta-Updates.png)](images/SinHUD-Beta-Updates.png)
 
 **Sleep Anywhere** is optional and off by default. Enable it under **F3 → Gameplay**. Stand on foot with empty hands and press **X** once. Choose **1**, **3** or **6 hours**, or **Until morning**. Press **Esc** to cancel. Ending the day can trigger a save.
 
 **Pause at 08:00** is experimental and only applies to **Until morning**. Press **X** at **Open Store** to open the store and resume time. If the game refuses, press **X** again at **Resume time**.
+
+**v0.15.36 Hotfix** · Save while **Open Store** is visible and reload that same save on this PC to restore the 08:00 pause. Keep both options enabled. SinHUD keeps a separate local record, so saves made before this hotfix won’t restore the pause.
 
 [![Beta sleep picker showing Pause at 08:00, Until morning and the green Open Store prompt](images/SinHUD-Sleep-Picker.gif)](images/SinHUD-Sleep-Picker.gif)
 
