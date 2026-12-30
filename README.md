@@ -11,11 +11,11 @@ Choose the row that matches your game in Steam. Open the release and download th
 | Steam branch | SinHUD release | ZIP |
 | --- | --- | --- |
 | Stable 2.2.9 | [v0.15.29](https://github.com/Siindbad/SinHUD/releases/tag/v0.15.29) | `SinHUD-v0.15.29-Stable-v2.2.9.zip` |
-| Beta 2.2.10 | [v0.15.36 Hotfix](https://github.com/Siindbad/SinHUD/releases/tag/v0.15.36) | `SinHUD-v0.15.36-Beta-v2.2.10.zip` |
+| Beta 2.2.10 | [v0.15.41](https://github.com/Siindbad/SinHUD/releases/tag/v0.15.41) | `SinHUD-v0.15.41-Beta-v2.2.10.zip` |
 
 Windows x64 · MelonLoader 0.7.5 · Single-player
 
-**Already using v0.15.34 or v0.15.35 on Beta?** Open **F3 → Updates → Check now** to find v0.15.36. Close the game and replace your existing `SinHUD.dll`. Keep just one copy.
+**Already on Beta?** Open **F3 > Updates > Check now** to find v0.15.41. Close the game and replace your existing `SinHUD.dll`. Keep just one copy.
 
 ## F4 · Your business at a glance
 
