@@ -1,4 +1,10 @@
 SinHUD - Enhanced Hud
+0.15.41 | Beta 2.2.10 | Model Vault Manager and Morning Safeguard
+
+- Organize models into colored folders in AI Lab. Move models between folders or back to the main vault. Includes folder navigation, counts and move confirmations in all 30 supported languages.
+- Optional Morning safeguard pauses at 08:00 when automatic opening and the daily report are both off. Press X at Open Store to start the day.
+- Improved font fallback for East Asian punctuation.
+
 0.15.36 | Beta 2.2.10 | 08:00 Pause Hotfix
 
 - Restored the 08:00 pause and Open Store prompt when reloading a save made during that pause on the same PC. Earlier saves have no local pause record.

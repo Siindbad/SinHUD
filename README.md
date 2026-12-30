@@ -61,7 +61,7 @@ Cyan labels show assigned roles, mint means complete and amber means a model is 
 | [![Mail, active employee restockers and the optional sleep shortcut](images/SinHUD-Notifications.gif)](images/SinHUD-Notifications.gif) | [![Square minimap with a north marker, parked vehicle locator and driving strip](images/SinHUD-Vehicle.png)](images/SinHUD-Vehicle.png) |
 | See empty shelves and what each employee restocker is doing. Idle staff disappear. Kyle stays in Operations. | The parked locator joins the square minimap at its default size and position. Move or resize it to separate the two. |
 
-*The notification and settings animations show Stable v0.15.29 controls. See the [Beta changes](#beta-changes) for the new sleep picker and update checker.*
+*The notification and settings animations show Stable v0.15.29 controls. See the [Beta changes](#beta-changes) for Model Vault folders, Morning safeguard, the sleep picker and the update checker.*
 
 ## F3 · Make it yours
 
@@ -77,6 +77,26 @@ Choose which cards appear, change their size and adjust background opacity. **Ed
 
 ### Beta changes
 
+#### Model Vault Manager · v0.15.41
+
+Open **AI Lab → Model Vault**. Click **Move** on a model, then choose a folder. Open the folder to see its models. The back arrow and **Model Vault** both return you to the unassigned models. To move a model back, choose **Move → Move to main vault**.
+
+[![Move Fusion B into AI Services, see the count increase and open the folder](images/SinHUD-Model-Vault.gif)](images/SinHUD-Model-Vault.gif)
+
+*Illustrated walkthrough with sample models. Folder counts follow the active field filter.*
+
+Use **New folder** to choose a name and color. Open a folder and click **Edit folder** to rename, recolor or delete it. Deleting a folder keeps your models. Folders only organize the vault and have no effect on deployment or automatic model selection.
+
+**F3 → Gameplay → Model Vault folders** is on by default. Turning it off restores the original list and keeps your folders. Assignments are stored locally for this save slot and company name on this PC.
+
+#### Morning safeguard · v0.15.41
+
+Prefer to open the store yourself and skip the daily report? When both automatic opening and the daily report are off, the clock can run while the store stays closed. Turn on **F3 → Gameplay → Morning safeguard** to pause at **08:00**. Press **X** at the green **Open Store** prompt to open up and resume time.
+
+This single-player option is off by default. If either game setting is on, the game handles your morning as usual. You can leave Sleep Anywhere off. When you use the X sleep picker, its own **Pause at 08:00** switch still applies.
+
+#### Updates and Sleep Anywhere
+
 **F3 → Updates** checks the [compatibility list](compatibility.json) for your branch, game version and Steam build. **View release** opens the matching GitHub page. **Compatibility pending** means there’s no verified match yet. Check again after the new build has been tested.
 
 [![Example of the Beta Updates panel in v0.15.35](images/SinHUD-Beta-Updates.png)](images/SinHUD-Beta-Updates.png)
@@ -85,7 +105,7 @@ Choose which cards appear, change their size and adjust background opacity. **Ed
 
 **Pause at 08:00** is experimental and only applies to **Until morning**. Press **X** at **Open Store** to open the store and resume time. If the game refuses, press **X** again at **Resume time**.
 
-**v0.15.36 Hotfix** · Save while **Open Store** is visible and reload that same save on this PC to restore the 08:00 pause. Keep both options enabled. SinHUD keeps a separate local record, so saves made before this hotfix won’t restore the pause.
+**Restoring a sleep picker pause** · Save while **Open Store** is visible and reload that same save on this PC to restore the 08:00 pause. Keep both options enabled. SinHUD keeps a separate local record, so saves made before v0.15.36 won’t restore the pause.
 
 [![Beta sleep picker showing Pause at 08:00, Until morning and the green Open Store prompt](images/SinHUD-Sleep-Picker.gif)](images/SinHUD-Sleep-Picker.gif)
 
